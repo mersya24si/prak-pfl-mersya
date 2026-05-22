@@ -21,6 +21,9 @@ const Customers = React.lazy(() => import("./pages/Customers"));
 const MainLayout = React.lazy(() => import("./layouts/MainLayout"));
 const AuthLayout = React.lazy(() => import("./layouts/AuthLayout"));
 
+const Products = React.lazy(() => import("./pages/Products"));
+const ProductDetail = React.lazy(() => import("./pages/ProductDetail"));
+
 function App() {
   const [count, setCount] = useState(0);
 
@@ -31,6 +34,8 @@ function App() {
         <Route path="/" element={<Dashboard />} />
         <Route path="/orders" element={<Orders />} />
         <Route path="/customers" element={<Customers />} />
+        <Route path="/products/:id" element={<ProductDetail />} /> 
+        <Route path="/products" element={<Products />} />
         <Route path="/error-400" element={<error-400 />} />
         <Route path="/error-401" element={<error-401 />} />
         <Route path="/error-403" element={<error-403 />} />
