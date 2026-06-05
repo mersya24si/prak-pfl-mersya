@@ -90,7 +90,7 @@ export default function Header() {
              
                 <div id="profile-container" className="flex items-center space-x-4 border-l pl-4 border-gray-300">
                     <span id="profile-text" className="text-gray-700 hidden md:block">
-                        Hello, <b>Mersya Grande</b>
+                        Hai, <b>Mersya Grande</b>
                     </span>
                     <img
                         id="profile-avatar"
