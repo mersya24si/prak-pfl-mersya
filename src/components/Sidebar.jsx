@@ -48,6 +48,13 @@ export default function Sidebar() {
               <FaPuzzlePiece className="mr-4 text-xl" /> Components
             </NavLink>
           </li>
+
+          <li>
+            <NavLink to="/fitur-xyz" className={menuClass}>
+              <FaPuzzlePiece className="mr-4 text-xl" /> Fitur Xyz
+            </NavLink>
+          </li>
+
           <li>
             <NavLink to="/error-400" className={menuClass}>
               <FaBan className="mr-4 text-xl" /> Error 400
