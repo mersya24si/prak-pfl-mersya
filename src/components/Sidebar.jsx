@@ -30,7 +30,7 @@ export default function Sidebar() {
           </li>
           <li>
             <NavLink id="menu-2" to="/orders" className={menuClass}>
-              <FaBox className="mr-4 text-xl" /> Order List
+              <FaBox className="mr-4 text-xl" /> OrderList
             </NavLink>
           </li>
           <li>
