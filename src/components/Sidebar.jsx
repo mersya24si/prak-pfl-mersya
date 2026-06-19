@@ -56,6 +56,12 @@ export default function Sidebar() {
           </li>
 
           <li>
+            <NavLink to="/Note" className={menuClass}>
+              <FaPuzzlePiece className="mr-4 text-xl" /> Note
+            </NavLink>
+          </li>
+
+          <li>
             <NavLink to="/error-400" className={menuClass}>
               <FaBan className="mr-4 text-xl" /> Error 400
             </NavLink>

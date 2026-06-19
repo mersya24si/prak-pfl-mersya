@@ -6,6 +6,7 @@ import "./assets/tailwind.css";
 import Loading from "./components/Loading";
 import NotFound from "./pages/NotFound";
 
+
 // Lazy loading untuk Pages dan Layouts
 const Dashboard = React.lazy(() => import("./pages/Dashboard"));
 const Customers = React.lazy(() => import("./pages/Customers"));
@@ -23,6 +24,7 @@ const Forgot = React.lazy(() => import("./pages/auth/Forgot"));
 const MainLayout = React.lazy(() => import("./layouts/MainLayout"));
 const AuthLayout = React.lazy(() => import("./layouts/AuthLayout"));
 const FiturXyz = React.lazy(() => import("./pages/FiturXyz"));
+const Note = React.lazy(() => import("./pages/Note"));
 
 function App() {
   const [count, setCount] = useState(0);
@@ -38,6 +40,7 @@ function App() {
           <Route path="/products/:id" element={<ProductDetail />} /> 
           <Route path="/components" element={<ComponentsPage />} />
           <Route path="/fitur-xyz" element={<FiturXyz />} />
+          <Route path="/note" element={<Note />} />
           <Route path="*" element={<NotFound errorCode="404" errorDescription="Sorry, we were unable to find that page" errorImage="/image_9dca28.jpg" />} />
           <Route path="/error-400" element={<NotFound errorCode="400" errorDescription="Bad Request. Server cannot process the request." />} />
           <Route path="/error-401" element={<NotFound errorCode="401" errorDescription="Unauthorized. You lack valid authentication credentials." />} />
